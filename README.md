@@ -1,3 +1,4 @@
+[![Actions Status](https://github.com/karupanerura/TOML-Dumper/actions/workflows/test.yml/badge.svg)](https://github.com/karupanerura/TOML-Dumper/actions)
 # NAME
 
 TOML::Dumper - It's new $module
